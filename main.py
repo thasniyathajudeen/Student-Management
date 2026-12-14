@@ -51,3 +51,5 @@ while True:
 
     else:
         print("Invalid choice!")
+# This is a temporary change for Git stash demonstration
+print("Welcome to Student Management System")
